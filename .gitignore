@@ -1,0 +1,34 @@
+# Build directories
+.gradle/
+build/
+/*/build/
+/*/target/
+/FurnitureStoreApp/.gradle/
+/FurnitureStoreApp/build/
+/CloudantJava/target/
+
+# Local configuration files
+local.properties
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Log files and crash files
+*.log
+*log*.txt
+build_output.txt
+crash_log.txt
+
+# Zip files (heavy archives in the parent directory)
+*.zip
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Node modules
+node_modules/
+package-lock.json

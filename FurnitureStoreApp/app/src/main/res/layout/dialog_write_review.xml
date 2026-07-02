@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="✍ Write a Review"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#333333" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="#1E88E5"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Rating -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Rating"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#555555" />
+
+    <RatingBar
+        android:id="@+id/ratingBarInput"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:rating="5"
+        android:stepSize="0.5"
+        android:layout_marginTop="4dp"
+        android:progressTint="#FFD700" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tap a star to set your rating"
+        android:textSize="11sp"
+        android:textColor="#999999"
+        android:layout_marginTop="2dp" />
+
+    <!-- Review Text -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Review"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#555555"
+        android:layout_marginTop="20dp" />
+
+    <EditText
+        android:id="@+id/etReviewComment"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="Share your experience with this product...\n\nTip: Mention quality, comfort, value for money, and how accurate the AR preview was!"
+        android:textSize="14sp"
+        android:padding="12dp"
+        android:gravity="top"
+        android:layout_marginTop="4dp"
+        android:background="#F5F5F5"
+        android:inputType="textMultiLine" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your review helps other shoppers make better decisions"
+        android:textSize="11sp"
+        android:textColor="#888888"
+        android:layout_marginTop="8dp"
+        android:gravity="center" />
+
+</LinearLayout>

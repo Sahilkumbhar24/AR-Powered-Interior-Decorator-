@@ -1,0 +1,674 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Top Bar -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_centerVertical="true"
+                android:src="@android:drawable/ic_menu_revert"
+                android:contentDescription="Back"
+                android:tint="#FFFFFF" />
+
+            <ImageView
+                android:id="@+id/btnShare"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_centerVertical="true"
+                android:layout_toStartOf="@id/btnFavorite"
+                android:layout_marginEnd="16dp"
+                android:src="@android:drawable/ic_menu_share"
+                android:contentDescription="Share"
+                android:tint="#FFFFFF" />
+
+            <ImageView
+                android:id="@+id/btnFavorite"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@android:drawable/btn_star_big_off"
+                android:contentDescription="Favorite"
+                android:tint="#FFFFFF" />
+        </RelativeLayout>
+
+        <!-- Product Image -->
+        <ImageView
+            android:id="@+id/productImage"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:scaleType="centerInside"
+            android:background="#FFFFFF"
+            android:padding="24dp"
+            android:contentDescription="Product Image" />
+
+        <!-- Image Counter -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="-40dp"
+            android:layout_marginEnd="16dp"
+            android:background="#80000000"
+            android:padding="8dp"
+            android:text="1 of 9"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <!-- Product Details Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Product Title -->
+            <TextView
+                android:id="@+id/productTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="HUVUDSPELARE"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!-- Product Category -->
+            <TextView
+                android:id="@+id/productCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gaming chair, black"
+                android:textColor="#AAAAAA"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp" />
+
+            <!-- Price -->
+            <TextView
+                android:id="@+id/productPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rs.6,990"
+                android:textColor="#FFD700"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"
+                android:background="#333333"
+                android:padding="8dp" />
+
+            <!-- Rating Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp"
+                android:gravity="center_vertical">
+
+                <RatingBar
+                    android:id="@+id/ratingBar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:numStars="5"
+                    android:rating="4.5"
+                    android:stepSize="0.5"
+                    android:isIndicator="true"
+                    style="?android:attr/ratingBarStyleSmall"
+                    android:progressTint="#FFD700" />
+
+                <TextView
+                    android:id="@+id/productRating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="4.5"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:layout_marginStart="8dp" />
+
+                <TextView
+                    android:id="@+id/reviewCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(589)"
+                    android:textColor="#AAAAAA"
+                    android:textSize="14sp"
+                    android:layout_marginStart="4dp" />
+            </LinearLayout>
+
+            <!-- Description -->
+            <TextView
+                android:id="@+id/productDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A comfortable gaming chair with ergonomic design"
+                android:textColor="#CCCCCC"
+                android:textSize="14sp"
+                android:layout_marginTop="16dp"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- Specifications Section -->
+            <LinearLayout
+                android:id="@+id/layoutSpecifications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="16dp"
+                android:background="#1A1A1A"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Product Specifications"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Length Row -->
+                <LinearLayout
+                    android:id="@+id/rowLength"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+                    <TextView
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="Length"
+                        android:textColor="#888888"
+                        android:textSize="13sp" />
+                    <TextView
+                        android:id="@+id/tvSpecLength"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="--"
+                        android:textColor="#FFFFFF"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <View
+                    android:id="@+id/dividerLength"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#222222" />
+
+                <!-- Breadth Row -->
+                <LinearLayout
+                    android:id="@+id/rowBreadth"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+                    <TextView
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="Breadth"
+                        android:textColor="#888888"
+                        android:textSize="13sp" />
+                    <TextView
+                        android:id="@+id/tvSpecBreadth"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="--"
+                        android:textColor="#FFFFFF"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <View
+                    android:id="@+id/dividerBreadth"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#222222" />
+
+                <!-- Width Row -->
+                <LinearLayout
+                    android:id="@+id/rowWidth"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+                    <TextView
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="Width"
+                        android:textColor="#888888"
+                        android:textSize="13sp" />
+                    <TextView
+                        android:id="@+id/tvSpecWidth"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="--"
+                        android:textColor="#FFFFFF"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <View
+                    android:id="@+id/dividerWidth"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#222222" />
+
+                <!-- Height Row -->
+                <LinearLayout
+                    android:id="@+id/rowHeight"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+                    <TextView
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="Height"
+                        android:textColor="#888888"
+                        android:textSize="13sp" />
+                    <TextView
+                        android:id="@+id/tvSpecHeight"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="--"
+                        android:textColor="#FFFFFF"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- View in 3D Button -->
+            <Button
+                android:id="@+id/btnViewIn3D"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="View in 3D"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#1E88E5"
+                android:textColor="#FFFFFF"
+                android:drawableStart="@android:drawable/ic_menu_view"
+                android:drawableTint="#FFFFFF"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp" />
+
+            <!-- Add to Bag Button -->
+            <Button
+                android:id="@+id/btnAddToBag"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Add to bag"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#1976D2"
+                android:textColor="#FFFFFF" />
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#333333"
+                android:layout_marginTop="24dp" />
+
+            <!-- Reviews Section Header -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <TextView
+                    android:id="@+id/tvReviewsHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Customer Reviews (0)"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_centerVertical="true" />
+
+                <Button
+                    android:id="@+id/btnWriteReview"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_alignParentEnd="true"
+                    android:text="✍ Write Review"
+                    android:textAllCaps="false"
+                    android:textSize="12sp"
+                    android:backgroundTint="#4CAF50"
+                    android:textColor="#FFFFFF"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp" />
+            </RelativeLayout>
+
+            <!-- Average Rating Summary -->
+            <LinearLayout
+                android:id="@+id/avgRatingLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp"
+                android:background="#1A1A1A"
+                android:padding="12dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tvAvgRating"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4.5"
+                        android:textColor="#FFD700"
+                        android:textSize="36sp"
+                        android:textStyle="bold" />
+
+                    <RatingBar
+                        android:id="@+id/avgRatingBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:numStars="5"
+                        android:rating="4.5"
+                        android:stepSize="0.1"
+                        android:isIndicator="true"
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:progressTint="#FFD700" />
+
+                    <TextView
+                        android:id="@+id/tvTotalReviews"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Based on 0 reviews"
+                        android:textColor="#AAAAAA"
+                        android:textSize="11sp"
+                        android:layout_marginTop="2dp" />
+                </LinearLayout>
+
+                <!-- Rating Distribution Bars -->
+                <LinearLayout
+                    android:id="@+id/ratingDistributionLayout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="16dp">
+
+                    <!-- 5 Star -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="3dp">
+
+                        <TextView
+                            android:layout_width="20dp"
+                            android:layout_height="wrap_content"
+                            android:text="5"
+                            android:textColor="#AAAAAA"
+                            android:textSize="11sp"
+                            android:gravity="end" />
+
+                        <TextView
+                            android:layout_width="12dp"
+                            android:layout_height="wrap_content"
+                            android:text="★"
+                            android:textColor="#FFD700"
+                            android:textSize="10sp"
+                            android:gravity="center" />
+
+                        <ProgressBar
+                            android:id="@+id/progressBar5"
+                            style="@android:style/Widget.ProgressBar.Horizontal"
+                            android:layout_width="0dp"
+                            android:layout_height="8dp"
+                            android:layout_weight="1"
+                            android:layout_marginStart="4dp"
+                            android:layout_marginEnd="4dp"
+                            android:max="100"
+                            android:progress="0"
+                            android:progressDrawable="@android:drawable/progress_horizontal"
+                            android:progressTint="#4CAF50"
+                            android:progressBackgroundTint="#333333" />
+
+                        <TextView
+                            android:id="@+id/tvCount5"
+                            android:layout_width="20dp"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="#888888"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <!-- 4 Star -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="3dp">
+
+                        <TextView
+                            android:layout_width="20dp"
+                            android:layout_height="wrap_content"
+                            android:text="4"
+                            android:textColor="#AAAAAA"
+                            android:textSize="11sp"
+                            android:gravity="end" />
+
+                        <TextView
+                            android:layout_width="12dp"
+                            android:layout_height="wrap_content"
+                            android:text="★"
+                            android:textColor="#FFD700"
+                            android:textSize="10sp"
+                            android:gravity="center" />
+
+                        <ProgressBar
+                            android:id="@+id/progressBar4"
+                            style="@android:style/Widget.ProgressBar.Horizontal"
+                            android:layout_width="0dp"
+                            android:layout_height="8dp"
+                            android:layout_weight="1"
+                            android:layout_marginStart="4dp"
+                            android:layout_marginEnd="4dp"
+                            android:max="100"
+                            android:progress="0"
+                            android:progressDrawable="@android:drawable/progress_horizontal"
+                            android:progressTint="#8BC34A"
+                            android:progressBackgroundTint="#333333" />
+
+                        <TextView
+                            android:id="@+id/tvCount4"
+                            android:layout_width="20dp"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="#888888"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <!-- 3 Star -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="3dp">
+
+                        <TextView
+                            android:layout_width="20dp"
+                            android:layout_height="wrap_content"
+                            android:text="3"
+                            android:textColor="#AAAAAA"
+                            android:textSize="11sp"
+                            android:gravity="end" />
+
+                        <TextView
+                            android:layout_width="12dp"
+                            android:layout_height="wrap_content"
+                            android:text="★"
+                            android:textColor="#FFD700"
+                            android:textSize="10sp"
+                            android:gravity="center" />
+
+                        <ProgressBar
+                            android:id="@+id/progressBar3"
+                            style="@android:style/Widget.ProgressBar.Horizontal"
+                            android:layout_width="0dp"
+                            android:layout_height="8dp"
+                            android:layout_weight="1"
+                            android:layout_marginStart="4dp"
+                            android:layout_marginEnd="4dp"
+                            android:max="100"
+                            android:progress="0"
+                            android:progressDrawable="@android:drawable/progress_horizontal"
+                            android:progressTint="#FFC107"
+                            android:progressBackgroundTint="#333333" />
+
+                        <TextView
+                            android:id="@+id/tvCount3"
+                            android:layout_width="20dp"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="#888888"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <!-- 2 Star -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="3dp">
+
+                        <TextView
+                            android:layout_width="20dp"
+                            android:layout_height="wrap_content"
+                            android:text="2"
+                            android:textColor="#AAAAAA"
+                            android:textSize="11sp"
+                            android:gravity="end" />
+
+                        <TextView
+                            android:layout_width="12dp"
+                            android:layout_height="wrap_content"
+                            android:text="★"
+                            android:textColor="#FFD700"
+                            android:textSize="10sp"
+                            android:gravity="center" />
+
+                        <ProgressBar
+                            android:id="@+id/progressBar2"
+                            style="@android:style/Widget.ProgressBar.Horizontal"
+                            android:layout_width="0dp"
+                            android:layout_height="8dp"
+                            android:layout_weight="1"
+                            android:layout_marginStart="4dp"
+                            android:layout_marginEnd="4dp"
+                            android:max="100"
+                            android:progress="0"
+                            android:progressDrawable="@android:drawable/progress_horizontal"
+                            android:progressTint="#FF9800"
+                            android:progressBackgroundTint="#333333" />
+
+                        <TextView
+                            android:id="@+id/tvCount2"
+                            android:layout_width="20dp"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="#888888"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <!-- 1 Star -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="20dp"
+                            android:layout_height="wrap_content"
+                            android:text="1"
+                            android:textColor="#AAAAAA"
+                            android:textSize="11sp"
+                            android:gravity="end" />
+
+                        <TextView
+                            android:layout_width="12dp"
+                            android:layout_height="wrap_content"
+                            android:text="★"
+                            android:textColor="#FFD700"
+                            android:textSize="10sp"
+                            android:gravity="center" />
+
+                        <ProgressBar
+                            android:id="@+id/progressBar1"
+                            style="@android:style/Widget.ProgressBar.Horizontal"
+                            android:layout_width="0dp"
+                            android:layout_height="8dp"
+                            android:layout_weight="1"
+                            android:layout_marginStart="4dp"
+                            android:layout_marginEnd="4dp"
+                            android:max="100"
+                            android:progress="0"
+                            android:progressDrawable="@android:drawable/progress_horizontal"
+                            android:progressTint="#F44336"
+                            android:progressBackgroundTint="#333333" />
+
+                        <TextView
+                            android:id="@+id/tvCount1"
+                            android:layout_width="20dp"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="#888888"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Reviews List -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvReviews"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:nestedScrollingEnabled="false" />
+
+            <!-- No Reviews Message -->
+            <TextView
+                android:id="@+id/tvNoReviews"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No reviews yet. Be the first to review!"
+                android:textColor="#888888"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:padding="24dp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

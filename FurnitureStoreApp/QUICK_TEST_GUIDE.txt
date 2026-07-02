@@ -1,0 +1,61 @@
+═══════════════════════════════════════════════════════════
+  QUICK TEST GUIDE - AR Furniture App with Auto-Placement
+═══════════════════════════════════════════════════════════
+
+BUILD:
+------
+gradlew clean assembleDebug
+gradlew installDebug
+
+FLOW:
+-----
+1. Product Grid → Tap product
+2. 3D Viewer (dark bg, rotatable model) → Tap "View in your space"
+3. AR Camera (auto-places model on surface)
+4. Interact (scale, rotate, move)
+
+WHAT'S NEW:
+-----------
+✓ 3D Model Viewer screen (like IKEA)
+✓ Automatic model placement (no tapping!)
+✓ Dark professional UI
+✓ Smooth user experience
+
+TEST STEPS:
+-----------
+1. [ ] Open app → See product grid
+2. [ ] Tap any product card
+3. [ ] 3D viewer opens (dark background)
+4. [ ] Model visible and rotatable
+5. [ ] Tap "View in your space"
+6. [ ] Camera opens
+7. [ ] Move device to detect surfaces
+8. [ ] Green planes appear
+9. [ ] MODEL PLACES AUTOMATICALLY (no tap!)
+10. [ ] Can scale/rotate/move model
+
+KEY FEATURES:
+-------------
+• 3D Viewer: Dark bg, X button, menu, "View in your space" button
+• Auto-Place: Detects surface, places model automatically
+• No Tapping: Model appears instantly when surface found
+• Professional: Matches IKEA/Amazon AR experience
+
+FILES CREATED:
+--------------
+• Model3DViewerActivity.java
+• ARAutoPlaceActivity.java
+• activity_3d_viewer.xml
+• activity_ar_auto_place.xml
+
+TROUBLESHOOTING:
+----------------
+Model not showing in 3D viewer?
+→ Check sofa.glb in assets folder
+
+Model not auto-placing?
+→ Ensure good lighting, textured surface, move device slowly
+
+═══════════════════════════════════════════════════════════
+Ready to test! Build and enjoy your auto-placement AR app! 🚀
+═══════════════════════════════════════════════════════════
